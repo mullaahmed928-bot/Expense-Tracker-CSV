@@ -1,0 +1,10 @@
+date,category,amount,note
+2026-12-01,Food,150,Lunch
+2026-12-02,Travel,80,Bus fare
+2026-12-03,Shopping,500,Clothes
+2026-12-04,Food,abc,Dinner
+invalid-date,Travel,100,Taxi
+2026-12-05,Education,250,Books
+2026-12-06,Food,-50,Invalid negative amount
+2026-12-07,,100,Missing category
+2026-12-08,Travel,60,Metro
